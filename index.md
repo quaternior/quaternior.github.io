@@ -15,6 +15,8 @@ My research focuses on **efficient AI systems**, particularly LLM inference and 
 
 ## News
 
+- **[Dec. 2026]** Our papers, **[QSpar](https://openreview.net/forum?id=o9QQ5aTWFw)** and **[Dynin-Omni](https://openreview.net/forum?id=AcFMWNvY8v)**, were accepted to **ICLR 2027**! [Lab announcement](https://aidas.snu.ac.kr/news/2026-12-16-5-papers-have-been-accepted-to-iclr-2027/)
+
 - **[Sep. 2026]** Our paper, **Dynin-Robotics**, was accepted to **NeurIPS 2026**!
 - **[Jul. 2026]** Our paper, **Unified Static-Dynamic Pruning for Efficient LLM Inference (SPDP)**, was accepted to **VLDB 2026**!
 
